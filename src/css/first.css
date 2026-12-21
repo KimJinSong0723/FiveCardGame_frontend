@@ -1,0 +1,59 @@
+#first{
+    user-select: none;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    width:auto;
+    height:auto;
+    transition:1s;
+}
+#list{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+     text-align:center;
+   width:1000px;
+    height:100vh;
+    background:linear-gradient(to right top,rgba(223, 64, 11, 0.749),green,tomato,rgba(212, 7, 147, 0.629),aqua);
+}
+#listmain{
+    margin:5rem;
+    justify-content:center;
+    align-items: center;
+    text-align:center;
+    width:250px;
+}
+#login{
+    margin-left:50px;
+     display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    width:500px;
+     height:100vh;
+}
+.listdet{
+    position:relative;
+    margin:1rem;
+    width:250px;
+    padding:1rem;
+    border:0.1rem solid black;
+    color:aqua;
+    border-radius:1rem;
+    float:left;
+    transition:0.3s;
+    box-shadow:3px 3px 30px rgb(2, 241, 105);
+}
+.listdet:hover{
+    cursor: pointer;
+    background:pink;
+    color:red;
+    border-color:green;
+}
+#name{
+    float:left;
+}
+#user{
+    float:right;
+}
